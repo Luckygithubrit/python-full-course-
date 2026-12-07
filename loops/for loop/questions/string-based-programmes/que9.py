@@ -1,0 +1,1 @@
+# Print only vowels from a string.
