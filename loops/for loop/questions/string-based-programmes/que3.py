@@ -1,1 +1,0 @@
-# Count uppercase and lowercase letters.

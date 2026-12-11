@@ -1,1 +1,0 @@
-# Check whether a number is Armstrong.

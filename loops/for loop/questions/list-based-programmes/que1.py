@@ -1,1 +1,0 @@
-# Find the sum of all list elements.

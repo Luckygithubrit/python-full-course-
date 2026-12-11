@@ -25,4 +25,3 @@ print("Sum of even numbers from 1 to", a, "is", sum)
 print("Count of even numbers from 1 to", a, "is", count)
 
 
-explan

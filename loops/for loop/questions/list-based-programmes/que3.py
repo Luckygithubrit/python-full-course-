@@ -1,1 +1,0 @@
-# Find the smallest element in a list.

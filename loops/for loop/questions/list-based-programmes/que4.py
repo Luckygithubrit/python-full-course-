@@ -1,1 +1,0 @@
-#  Count even and odd numbers in a list.

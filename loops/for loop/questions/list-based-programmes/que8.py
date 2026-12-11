@@ -1,1 +1,0 @@
-# Find common elements in two lists.

@@ -1,1 +1,0 @@
-# Find the product of digits of a number.

@@ -1,1 +1,0 @@
-# Count positive and negative numbers.
