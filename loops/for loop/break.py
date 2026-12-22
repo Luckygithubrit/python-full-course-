@@ -5,4 +5,4 @@ for i in range(10):
   if i == 5:
     break
   print(i)# This will print numbers from 0 to 4 and then exit the loop when i equals 5.
-    
+
