@@ -1,0 +1,3 @@
+Non-Local Scope
+
+A variable declared inside an outer function and used in an inner function is called a non-local variable.

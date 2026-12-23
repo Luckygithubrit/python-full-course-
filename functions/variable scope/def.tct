@@ -1,0 +1,9 @@
+Variable Scope refers to the area or region of a program where a variable can be accessed or used.
+
+In Python, variables have different scopes depending on where they are declared.
+
+There are 4 types of variable scopes in Python.
+1. Local Scope
+2. Enclosing Scope
+3. Global Scope
+4. Built-in Scope

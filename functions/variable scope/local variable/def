@@ -1,0 +1,4 @@
+A variable declared inside a function is called a local variable.
+
+
+Here, we can access and modify the local variable inside the function.

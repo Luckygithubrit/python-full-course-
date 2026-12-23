@@ -1,0 +1,3 @@
+Default (Built-in) Scope
+Python provides predefined functions such as print(), len(), sum() and max().
+
