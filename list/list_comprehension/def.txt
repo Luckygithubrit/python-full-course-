@@ -1,0 +1,12 @@
+List Comprehension in Python
+List comprehension is a short and simple way to create a new list using an existing sequence (list, tuple, string, range, etc.).
+
+It allows us to write a for loop and condition in a single line.
+
+1. Syntax
+new_list = [expression for variable in iterable]
+
+
+- Expression: Value to be added to the list.
+- Variable: Takes each element one by one.
+- Iterable: Sequence such as list, tuple, string or range.
