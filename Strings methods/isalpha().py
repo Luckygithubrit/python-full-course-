@@ -2,7 +2,7 @@
 
 # syntax is: string.isalpha()
 a="lucky is good boy"
-print(a.isalpha())
+print(a.isalpha())#False
 
 # ex2
 b="luckyisgoodboy"

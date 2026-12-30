@@ -1,0 +1,34 @@
+1. What is a Method?
+Definition: A method is a function that is associated with an object or a class. It is used to perform a specific operation on that object.
+
+In simple words:
+- Function → Called independently using its name.
+- Method → Called using an object or class.
+
+
+Example
+Function:
+print(len("Python"))
+
+
+Method:
+a = "python"
+print(a.upper())
+
+
+Output:
+6
+PYTHON
+
+
+Here:
+- len() is a built-in function.
+- upper() is a string method.
+- a is the object.
+
+Types of Methods in Python
+Python methods are commonly classified into three types:
+1. Instance Methods
+2. Class Methods
+3. Static Methods
+
