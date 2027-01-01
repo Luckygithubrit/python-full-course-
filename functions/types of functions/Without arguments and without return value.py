@@ -6,3 +6,4 @@ def add():
     print(a + b)
 
 add()#30
+

@@ -1,3 +1,5 @@
+# Definition: An Armstrong number is a number whose sum of each digit raised to the power of the total number of digits is equal to the original number.
+
 a=int(input("enter a number:"))
 same=a;
 count=0;

@@ -4,4 +4,3 @@ a="lucky is good boy@gmail.com"
 b="rgrff_svf_ff$$$edf"
 print(a.title())#Lucky Is Good Boy@gmail.com
 print(b.title())#Rgrff_Svf_Ff$$$Edf
-
